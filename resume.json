@@ -1,117 +1,113 @@
 {
   "titleNameMap": {
     "educationList": "教育背景",
-    "workExpList": "校园经历",
-    "projectList": "项目与实践经历",
-    "skillList": "技能与证书",
-    "awardList": "荣誉奖励",
+    "workExpList": "工作经历",
+    "projectList": "项目经验",
+    "skillList": "个人技能",
+    "awardList": "更多信息",
     "workList": "个人作品",
-    "aboutme": "核心优势"
+    "aboutme": "个人评价"
   },
   "avatar": {
-    "src": "photo.jpg",
-    "hidden": true
+    "src": "https://avatars.githubusercontent.com/u/15646325?v=4",
+    "hidden": false
   },
   "profile": {
-    "name": "雷聪",
-    "email": "leicong2026@163.com",
-    "mobile": "136-9556-0348",
-    "github": "",
-    "zhihu": "",
+    "name": "廖晓娟 (新茗)",
+    "email": "736xxxx86@qq.com",
+    "mobile": "156xxxx7119",
+    "github": "https://github.com/visiky (1.1k 粉丝)",
+    "zhihu": "https://www.zhihu.com/people/visiky",
     "workExpYear": ""
   },
   "educationList": [
     {
       "edu_time": [
-        "2026.09",
-        "2029.06"
+        "2014.09.01",
+        "2018.06.30"
       ],
-      "school": "河北工业大学",
-      "major": "数学专业",
-      "academic_degree": "硕士研究生一年级"
-    },
-    {
-      "edu_time": [
-        "2022.09",
-        "2026.06"
-      ],
-      "school": "安庆师范大学",
-      "major": "数学与应用数学",
+      "school": "华南理工大学",
+      "major": "网络工程",
       "academic_degree": "本科"
     }
   ],
   "awardList": [
     {
-      "award_info": "全国大学生数学建模竞赛 安徽省三等奖",
-      "award_time": "2024.09"
+      "award_info": "英语 CET6",
+      "award_time": "2015"
     },
     {
-      "award_info": "校二等奖学金",
-      "award_time": "2025.09"
+      "award_info": "蚂蚁近卫军 卓越个人奖",
+      "award_time": "2018.09"
     },
     {
-      "award_info": "五好学生",
-      "award_time": "2025.09"
+      "award_info": "前端练习生 可视化讲师",
+      "award_time": "2020.10"
     },
     {
-      "award_info": "优秀共青团员",
-      "award_time": "2025.09"
-    },
-    {
-      "award_info": "数理学院优秀志愿者",
-      "award_time": ""
+      "award_info": "前端早早聊 分享 “如何构思和开发开箱即用的可视化图表库 G2Plot”",
+      "award_time": "2021.07"
     }
   ],
   "workExpList": [
     {
-      "company_name": "安庆师范大学数理学院资助委员会",
-      "department_name": "资助工作负责人",
+      "company_name": "蚂蚁集团",
+      "department_name": "体验技术部",
       "work_time": [
-        "2023.09",
-        "2026.06"
+        "2018.06",
+        null
       ],
-      "work_desc": "1. 协助开展资助相关数据的收集、核对与汇总，整理资助信息表格，关注数据准确性与材料提交时效；\n2. 参与策划“诚信资助宣讲”“防诈骗宣讲”等院级活动，协调对接各班级，跟进活动通知、组织与执行；\n3. 承担跨班级沟通和活动进度跟进，及时同步相关信息，推动活动按计划开展；\n4. 负责学院资助工作公众号日常运营与内容策划，参与推文撰写和排版。"
-    }
-  ],
-  "skillList": [
-    {
-      "skill_name": "办公软件",
-      "skill_level": "",
-      "skill_desc": "Office（Excel / Word / PowerPoint），可完成表格整理、文档编辑及基础汇报材料制作"
+      "work_desc": "1. 担任蚂蚁高管决策和管理协同产品 “数据作战室” 的前端负责人\r\n2. 负责蚂蚁敏捷 BI 产品 “DeepInsight” 的可视分析模块产品能力建设\n3. 数据可视化 AntV 团队核心成员，负责 G2、G2Plot 开源技术的建设"
     },
     {
-      "skill_name": "数据与计算工具",
-      "skill_level": "",
-      "skill_desc": "MATLAB（数值计算与数据分析）；具备数学建模和定量分析基础"
+      "company_name": "蚂蚁金服",
+      "department_name": "大数据部",
+      "work_time": [
+        "2017.06",
+        "2017.12"
+      ],
+      "work_desc": "前端实习生。使用 React 参与开发多类数据产品的研发工作，同时也参与大型 BI 产品的重构工作，有良好的编码习惯。"
     },
     {
-      "skill_name": "证书",
-      "skill_level": "",
-      "skill_desc": "CET-4（524 分）、CET-6、全国计算机二级、高中数学教师资格证、普通话二级甲等"
+      "company_name": "数沃信息科技有限公司",
+      "department_name": "",
+      "work_time": [
+        "2017.03",
+        "2017.05"
+      ],
+      "work_desc": "前端实习生。使用 Vue 来实现平台功能和逻辑，再用 ECharts 来对数据挖掘分析后的可视化结果进行展示"
     }
   ],
+  "skillList": [],
   "projectList": [
     {
-      "project_name": "全国大学生数学建模竞赛",
-      "project_role": "模型建立与论文撰写",
-      "project_time": "2024.09",
-      "project_desc": "安徽省三等奖；围绕电子产品生产质量检测与成本优化问题开展建模分析。",
-      "project_content": "1. 负责模型建立与论文撰写；\n2. 建立假设检验与贝叶斯抽样模型，量化不同检测策略下的期望成本，为检测方案比较提供定量依据；\n3. 使用 MATLAB 进行数值计算与结果分析，完成竞赛论文撰写及排版。"
+      "project_name": "数据作战室",
+      "project_role": "前端负责人",
+      "project_time": "2019.04 - 2020.06",
+      "project_desc": "面向总裁和高管以及决策 BI 的数字化经营决策和管理协同的数据产品。提供一站式的数据化经营决策和管理协同功能，让高管高效获取指标进展以及决策洞察，并提升管理效率。",
+      "project_content": "1. 独立负责产品从 0 到 1 的开发、产品功能迭代（在项目中具有推动项目进度的经验） 2. 产品体验精雕细琢的打磨 3. 建立稳定性保障机制。目前仍在迭代中，帮助提升高管业务决策效率"
     },
     {
-      "project_name": "“返家乡”社会实践",
-      "project_role": "调研组成员",
-      "project_time": "2023.09",
-      "project_desc": "“一户一档”调研",
-      "project_content": "1. 参与“一户一档”调研，完成多户信息采集与录入，整理调研数据并协助撰写调研报告；\n2. 对调研信息进行归纳整理，梳理发现的问题并协助提出建议。"
+      "project_name": "DeepInsight",
+      "project_role": "可视分析负责人",
+      "project_time": "2018.07 - 2019.04 / 2020.07 - 至今",
+      "project_desc": "DeepInsight 是蚂蚁集团自主研发的自助式 BI 数据洞察分析平台，主要功能包括可视化看板搭建、智能分析、数据产品建站等。看板功能类似于火山引擎、PowerBI等产品。） ",
+      "project_content": "在该项目中主要负责可视化建设以及工程治理\n1. 主导开放能力建设，拉通产品、设计建设和扩展 40+ 可视化图形，提升丰富度\n2. 产品体验优化，尤其是对 ECharts 的体验顽疾进行攻克\n3. 主导可视化能力建设：业务标准化图表库建设、促进数据分析能力增强等可视化一体化建设。同时也是 AntV G2Plot 负责人，负责将可视化技术和业务相结合。"
+    },
+    {
+      "project_name": "G2、G2Plot",
+      "project_role": "核心开发者",
+      "project_time": "2019 - 至今",
+      "project_desc": "G2 是基于图形语法理论的可视化渲染引擎，G2Plot 是在 G2 基础上封装的开箱即用的统计可视化图表库",
+      "project_content": "AntV 可视化建设，赋能整个蚂蚁和阿里集团统计可视化分析相关业务。负责 AntV G2、G2Plot、ThemeSet 主题构建器等开源项目的研发工作，同时服务蚂蚁内部所有使用 G2 栈的用户，提供可视化解决方案和定制可视化的协助。"
     }
   ],
   "workList": [],
   "aboutme": {
-    "aboutme_desc": "求职意向：项目管理实习生 / 项目助理（天津安擎）｜在津院校，每周可实习 5 天，可到岗：【请填写】，可持续：【请填写】个月\n1. 数据整理与文档执行：有资助工作和调研中的信息采集、表格核对、数据汇总及材料整理经验；能够使用 Excel、Word、PPT 完成基础数据处理、文档编制和汇报材料整理。\n2. 沟通协调与任务跟进：曾担任学院资助工作负责人，协调对接多个班级，参与院级活动策划与执行，具备信息传达、进度跟进和多方沟通经验。\n3. 定量分析与问题解决：数学专业背景，考研初试 414 分（数学分析 140、高等代数 135），获全国大学生数学建模竞赛安徽省三等奖；具备模型建立、MATLAB 数值计算和结果分析基础。"
+    "aboutme_desc": "🌱 多年大型项目经历，专注在可视分析领域\n1. 项目管理: 具有独立跟进和推动项目进度经验，把控研发测试交付进展。2.可视化经验: 通用组件设计和开发经验丰富，也能完成定制可视化诉求\n其它: 1. 前端早早聊 分享 “如何构思和开发开箱即用的可视化图表库 G2Plot” 2. 蚂蚁集团前端练习生 可视化讲师 3. D2论坛小游戏: https://antv.gitee.io/zh/d2, https://antv-studio.antfin.com/bless-heatmap"
   },
   "theme": {
-    "color": "#1f4e79",
-    "tagColor": "#4a90c2"
+    "color": "#2f5785",
+    "tagColor": "#8bc34a"
   }
 }
