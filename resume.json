@@ -1,0 +1,117 @@
+{
+  "titleNameMap": {
+    "educationList": "教育背景",
+    "workExpList": "校园经历",
+    "projectList": "项目与实践经历",
+    "skillList": "技能与证书",
+    "awardList": "荣誉奖励",
+    "workList": "个人作品",
+    "aboutme": "核心优势"
+  },
+  "avatar": {
+    "src": "photo.jpg",
+    "hidden": true
+  },
+  "profile": {
+    "name": "雷聪",
+    "email": "leicong2026@163.com",
+    "mobile": "136-9556-0348",
+    "github": "",
+    "zhihu": "",
+    "workExpYear": ""
+  },
+  "educationList": [
+    {
+      "edu_time": [
+        "2026.09",
+        "2029.06"
+      ],
+      "school": "河北工业大学",
+      "major": "数学专业",
+      "academic_degree": "硕士研究生一年级"
+    },
+    {
+      "edu_time": [
+        "2022.09",
+        "2026.06"
+      ],
+      "school": "安庆师范大学",
+      "major": "数学与应用数学",
+      "academic_degree": "本科"
+    }
+  ],
+  "awardList": [
+    {
+      "award_info": "全国大学生数学建模竞赛 安徽省三等奖",
+      "award_time": "2024.09"
+    },
+    {
+      "award_info": "校二等奖学金",
+      "award_time": "2025.09"
+    },
+    {
+      "award_info": "五好学生",
+      "award_time": "2025.09"
+    },
+    {
+      "award_info": "优秀共青团员",
+      "award_time": "2025.09"
+    },
+    {
+      "award_info": "数理学院优秀志愿者",
+      "award_time": ""
+    }
+  ],
+  "workExpList": [
+    {
+      "company_name": "安庆师范大学数理学院资助委员会",
+      "department_name": "资助工作负责人",
+      "work_time": [
+        "2023.09",
+        "2026.06"
+      ],
+      "work_desc": "1. 协助开展资助相关数据的收集、核对与汇总，整理资助信息表格，关注数据准确性与材料提交时效；\n2. 参与策划“诚信资助宣讲”“防诈骗宣讲”等院级活动，协调对接各班级，跟进活动通知、组织与执行；\n3. 承担跨班级沟通和活动进度跟进，及时同步相关信息，推动活动按计划开展；\n4. 负责学院资助工作公众号日常运营与内容策划，参与推文撰写和排版。"
+    }
+  ],
+  "skillList": [
+    {
+      "skill_name": "办公软件",
+      "skill_level": "",
+      "skill_desc": "Office（Excel / Word / PowerPoint），可完成表格整理、文档编辑及基础汇报材料制作"
+    },
+    {
+      "skill_name": "数据与计算工具",
+      "skill_level": "",
+      "skill_desc": "MATLAB（数值计算与数据分析）；具备数学建模和定量分析基础"
+    },
+    {
+      "skill_name": "证书",
+      "skill_level": "",
+      "skill_desc": "CET-4（524 分）、CET-6、全国计算机二级、高中数学教师资格证、普通话二级甲等"
+    }
+  ],
+  "projectList": [
+    {
+      "project_name": "全国大学生数学建模竞赛",
+      "project_role": "模型建立与论文撰写",
+      "project_time": "2024.09",
+      "project_desc": "安徽省三等奖；围绕电子产品生产质量检测与成本优化问题开展建模分析。",
+      "project_content": "1. 负责模型建立与论文撰写；\n2. 建立假设检验与贝叶斯抽样模型，量化不同检测策略下的期望成本，为检测方案比较提供定量依据；\n3. 使用 MATLAB 进行数值计算与结果分析，完成竞赛论文撰写及排版。"
+    },
+    {
+      "project_name": "“返家乡”社会实践",
+      "project_role": "调研组成员",
+      "project_time": "2023.09",
+      "project_desc": "“一户一档”调研",
+      "project_content": "1. 参与“一户一档”调研，完成多户信息采集与录入，整理调研数据并协助撰写调研报告；\n2. 对调研信息进行归纳整理，梳理发现的问题并协助提出建议。"
+    }
+  ],
+  "workList": [],
+  "aboutme": {
+    "aboutme_desc": "求职意向：项目管理实习生 / 项目助理（天津安擎）｜在津院校，每周可实习 5 天，可到岗：【请填写】，可持续：【请填写】个月\n1. 数据整理与文档执行：有资助工作和调研中的信息采集、表格核对、数据汇总及材料整理经验；能够使用 Excel、Word、PPT 完成基础数据处理、文档编制和汇报材料整理。\n2. 沟通协调与任务跟进：曾担任学院资助工作负责人，协调对接多个班级，参与院级活动策划与执行，具备信息传达、进度跟进和多方沟通经验。\n3. 定量分析与问题解决：数学专业背景，考研初试 414 分（数学分析 140、高等代数 135），获全国大学生数学建模竞赛安徽省三等奖；具备模型建立、MATLAB 数值计算和结果分析基础。"
+  },
+  "theme": {
+    "color": "#1f4e79",
+    "tagColor": "#4a90c2"
+  }
+}
